@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+backend/.env
+.venv/
+.venv-pw/
+
+# Compiled binaries
+*.so
+
+# Large / generated files
+*.txt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
